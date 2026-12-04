@@ -208,7 +208,9 @@ MAILERS = {
 
 ## OUTPUT
 
+![alt text](<Screenshot 2026-12-04 135257.png>)
 
+![alt text](<Screenshot 2026-12-04 135348.png>)
 
 ## RESULT
 
